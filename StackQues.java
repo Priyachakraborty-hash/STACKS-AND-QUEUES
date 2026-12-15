@@ -9,7 +9,7 @@ public class StackQues
     {
       //balanced bracked tabhi hoga jab expresseion
       //ke aaage piche brackets ho aur wo kate ek k stah ek
-      //dur par agar brackets ho wo duplicate brackets nahi hai,eg ((a+b) + (c+d))
+      //dur par agar brackets ho wo duplicate brackets nahi hai,eg:((a+b) + (c+d))
       //stack par agar kuch bache na toh wo duplicate brackets nahi hai
         char ch = str.charAt(i);
         if(ch != ')')
